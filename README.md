@@ -9,13 +9,9 @@
 
 <br />
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=E2E8F0&center=true&vCenter=true&width=540&lines=Hi%2C+I'm+Biniyam.;Full-Stack+Web+%26+C%2B%2B+Developer;Turning+Ideas+%26+DSA+into+Real+Apps" alt="Typing Banner" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1200&color=A78BFA&center=true&vCenter=true&width=600&lines=Software+Engineer+%E2%80%A2+TypeScript+%26+Java;Web+Applications+%26+Problem+Solving;Building+Clean%2C+Scalable+Software" alt="Typing Banner" />
+</p>
 
 <sub><code>• system online — welcome_</code></sub>
 
