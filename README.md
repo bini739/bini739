@@ -10,11 +10,7 @@
 <br />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1200&color=A78BFA&center=true&vCenter=true&width=600&lines=Software+Engineer+%E2%80%A2+TypeScript+%26+Java;Web+Applications+%26+Problem+Solving;Building+Clean%2C+Scalable+Software" alt="Typing Banner" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Biniyam!;Building+cool+things+for+the+web;Always+learning%2C+always+shipping" alt="Typing Banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1100&color=A78BFA&center=true&vCenter=true&width=640&lines=Hey%2C+I'm+Biniyam+%E2%80%94+Software+Developer;Building+Web+Apps+with+TypeScript+%26+Java;Solving+Problems+with+C%2B%2B+%26+DSA;Always+learning%2C+always+shipping" alt="Typing Banner" />
 </p>
 
 <sub><code>• system online — welcome_</code></sub>
