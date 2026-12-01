@@ -37,7 +37,7 @@
 I'm **Biniyam** (`@bini739`), a software developer based in **Dilla, Ethiopia**.  
 I build modern web applications with **TypeScript, React, HTML/CSS, and Java**, and strengthen my algorithmic problem-solving with **C++ & Data Structures and Algorithms**.
 
-* **Currently building:** My developer portfolio ([`bini-portfolio`](https://github.com/bini739/bini739)) & web apps
+* **Currently building:** My developer portfolio ([`bini739`](https://github.com/bini739/bini739)) & web apps
 * **Practicing:** Data Structures & Algorithms in C++ ([`DSA-assignments`](https://github.com/bini739/DSA-assignments))
 * **Open to:** Internships, open-source collaboration, and freelance web projects
 * **Reach me at:** [umbini213@gmail.com](mailto:umbini213@gmail.com)
